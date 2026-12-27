@@ -22,6 +22,7 @@ python -m http.server 8000
 - 方式：和旧站「税税念」一样，GitHub Pages 从 `main` 分支根目录直接发布（legacy），带 `.nojekyll`；没有绑定自定义域名。
 - 有效期：GitHub Pages 免费版**没有按天/月到期的时间**，只要账号正常、仓库和 Pages 保持开启、仓库保持公开，页面就一直在（改动 push 到 `main` 后自动重新发布）。免费方案限额：站点 ≤ 1 GB、每月约 100 GB 流量、每小时最多 10 次构建；超了可能被限流。
 - 2026-12-28 首次部署后已用无头 Edge 打开线上地址做真实 Audio 冒烟：四支音频实际解码、进场/答题 BGM 实际播放、答对扣篮与压低、反馈浮层上静音（只静音不关反馈）、返回全停，全部通过，无控制台报错、无失败请求。
+- 分享：`assets/qr.png` 是纯二维码；`assets/share-card.png` 是酒红金分享卡（1080×1440）。两者都已用 zxing 解码校验，内容为线上地址；分享卡缩到 360×480 仍能识别。
 
 `manifest.webmanifest` 和图标已配好，可以「添加到主屏幕」；没有写 Service Worker，离线断网未做缓存。
 
@@ -95,7 +96,7 @@ D:\kings-ledger
 ├─ manifest.webmanifest    PWA 清单
 ├─ assets/
 │  ├─ icon-192.png / icon-512.png / apple-touch-icon.png  由 favicon 重新生成的酒红金 Cavs C 图标
-│  ├─ qr.png / share-card.png                               旧税税念的，本项目未使用
+│  ├─ qr.png / share-card.png                               新站分享二维码（纯码 / 酒红金分享卡）
 │  └─ sounds/             arena-entry.mp3、arena-quiz.mp3、dunk.wav、man.mp3
 ├─ previews/              e2e 跑出来的 16 张验收截图
 ├─ tests/
