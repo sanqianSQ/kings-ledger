@@ -1,0 +1,474 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12070b">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="王者总账 · KING'S LEDGER：财务会计期末复习客观题 60 道（单选 20、多选 20、判断 20）。酒红金黑骑士主场风，LeBron 进场播报、主场进攻 BGM 与命中扣篮重击。">
+  <meta property="og:title" content="王者总账 · KING'S LEDGER">
+  <meta property="og:description" content="60 道财务会计客观题。抛镁粉上场，把每一球打进。">
+  <meta property="og:type" content="website">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="王者总账">
+  <title>王者总账 · KING'S LEDGER</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./arena.css">
+</head>
+<body>
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.4 4.4L19 7.2"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 5.5L8 12l6.5 6.5"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 5.5L16 12l-6.5 6.5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 10.5V17"/><path d="M12 7.2h.01"/></symbol>
+    <symbol id="i-redo" viewBox="0 0 24 24"><path d="M5 8.5V4m0 4.5h4.5"/><path d="M5.8 8.4A8 8 0 1 1 4.9 15"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6M9 17h3"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8L12 3.6z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15.5H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M4 18.5A2.5 2.5 0 0 1 6.5 16H20"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11l8-7 8 7"/><path d="M6.5 9.5V20h11V9.5"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></symbol>
+    <symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 17.6l1.7-9.4 4.8 3.8L12 4.4l2.5 7.6 4.8-3.8L21 17.6z"/><path d="M4.2 20.6h15.6"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6"/><path d="M3.8 9.6c5.2 1.7 11.2 1.7 16.4 0M3.8 14.4c5.2-1.7 11.2-1.7 16.4 0M12 3.4v17.2"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.6h3.2L12 5.6v12.8l-4.8-4H4z"/><path d="M15.6 9.2a4.2 4.2 0 0 1 0 5.6M18.4 6.4a8 8 0 0 1 0 11.2"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9.6h3.2L12 5.6v12.8l-4.8-4H4z"/><path d="M16 9.5l5 5M21 9.5l-5 5"/></symbol>
+    <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="14.6" r="5.8"/><path d="M8.6 9.4L10 4h4l1.4 5.4M9.6 14.2l1.8 1.8 3.2-3.4"/></symbol>
+    <symbol id="i-cavs" viewBox="0 0 85.39 73.48"><path fill="currentColor" d="M85.39,14.63V8.36L83.86,6.81C64.17-11.92,22,12.67,7.69,24.52l-7.07,11,8.79-2.18C-4.1,50.25.73,61.36,1.3,62.51c1.42,4,4.67,7.2,9.93,9.3,4,1.6,8.53,1.79,12.42,1.61C40.44,72.64,60.29,62.17,73.11,51l.3-.26L76,37.9l-5,2.77a310.41,310.41,0,0,1-31.21,11.8c-9.11,2.84-13.29,3.3-16.27,2.61L23.13,55a1.46,1.46,0,0,1-1-1.26c-.14-5.7,9.66-18,14.6-23.25,4.6-4.94,11.83-10.36,17.95-12.94,4.1-1.72,6.74-2.41,8-2.28a26.36,26.36,0,0,1-1.7,4s-4.76,9.39-6.34,12.49a.32.32,0,0,0,.44.42Z"/><path fill="var(--cavs-inner, #3a0b15)" d="M46.51,13.71c-5.65,3-12.12,9-14.15,11.13C15.85,42.43,4.28,65.93,40.44,54.67a310.14,310.14,0,0,0,31.5-11.92C22.55,84.47-24.07,67,21.81,23.16c-4.18.95-8.39,1.86-12.52,3C24,14,64.27-8.66,82.26,8.46L63,20.24c8.25-16.17-6.61-12.37-16.53-6.53"/></symbol>
+    <symbol id="i-lj" viewBox="0 0 64 64"><path fill="currentColor" d="M12 26L7 9l14 8L32 5l11 12 14-8-5 17z"/><rect x="12" y="29" width="40" height="4.2" rx="1.4" fill="currentColor"/><path fill="currentColor" d="M12 37h9.5v14.5H34V59H12zM35 37h9.5v17c0 2 .7 3 2.8 3H52v6h-6.5C38 63 35 60 35 54z"/></symbol>
+    <symbol id="i-witness" viewBox="0 0 48 32"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M3 16C9 8.5 15 5 24 5s15 3.5 21 11c-6 7.5-12 11-21 11S9 23.5 3 16z"/><circle cx="24" cy="16" r="7" fill="currentColor"/><circle cx="21.6" cy="13.6" r="2" fill="#2a0c10"/></symbol>
+  </svg>
+
+  <div class="chalk-layer" id="chalkLayer" aria-hidden="true"></div>
+  <div class="court-fx" id="courtFx" aria-hidden="true">
+    <div class="fx-hoop"><span class="fx-rim"></span><span class="fx-net"></span></div>
+    <div class="fx-ball"></div>
+    <div class="fx-pop" id="fxPop">+2</div>
+  </div>
+  <div class="arena-backdrop" aria-hidden="true">
+    <svg class="emblem bd-emblem bd-cavs"><use href="#i-cavs"></use></svg>
+    <svg class="emblem bd-emblem bd-lj"><use href="#i-lj"></use></svg>
+    <svg class="emblem bd-emblem bd-crown"><use href="#i-crown"></use></svg>
+    <span class="bd-word bd-word-a">WITNESS</span>
+    <span class="bd-word bd-word-b">KING JAMES</span>
+  </div>
+
+  <div class="app-shell" id="appShell">
+    <header class="topbar">
+      <div class="topbar-left">
+        <button class="round-button" id="backBtn" type="button" aria-label="返回" hidden>
+          <svg class="icon"><use href="#i-left"></use></svg>
+        </button>
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true"><svg class="emblem"><use href="#i-cavs"></use></svg></div>
+          <div class="brand-copy">
+            <p class="brand-title">王者总账</p>
+            <p class="brand-sub" id="brandSub">KING'S LEDGER · 财务会计</p>
+          </div>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <button class="round-button sound-button" id="soundBtn" type="button" aria-label="关闭声音" aria-pressed="true">
+          <svg class="icon"><use id="soundIconUse" href="#i-sound"></use></svg>
+        </button>
+        <button class="round-button" id="infoBtn" type="button" aria-label="题库与玩法说明" aria-haspopup="dialog">
+          <svg class="icon"><use href="#i-info"></use></svg>
+        </button>
+      </div>
+    </header>
+    <div class="arena-ticker" aria-hidden="true">
+      <div class="arena-ticker-track">
+        <span><svg class="emblem"><use href="#i-cavs"></use></svg> CLEVELAND CAVALIERS <b>◆</b> KING JAMES <b>23</b> <svg class="emblem"><use href="#i-lj"></use></svg> WITNESS <b>◆</b> THE LAND · 216 <b>◆</b> STRIVE FOR GREATNESS <b>◆</b></span>
+        <span><svg class="emblem"><use href="#i-cavs"></use></svg> CLEVELAND CAVALIERS <b>◆</b> KING JAMES <b>23</b> <svg class="emblem"><use href="#i-lj"></use></svg> WITNESS <b>◆</b> THE LAND · 216 <b>◆</b> STRIVE FOR GREATNESS <b>◆</b></span>
+      </div>
+    </div>
+
+    <!-- ============ 首页 ============ -->
+    <section class="view" id="homeView" aria-label="首页">
+      <div class="home-hero">
+        <div class="hero-court" aria-hidden="true"></div>
+        <div class="hero-jersey" aria-hidden="true">23</div>
+        <svg class="emblem hero-cavs-bg" aria-hidden="true"><use href="#i-cavs"></use></svg>
+        <span class="hero-king-word" aria-hidden="true">KING JAMES · 23</span>
+        <div class="hero-badges" aria-hidden="true">
+          <span class="hero-seal crest-c"><svg class="emblem"><use href="#i-cavs"></use></svg></span>
+          <span class="hero-lj-seal"><svg class="emblem"><use href="#i-lj"></use></svg></span>
+          <span class="hero-crown-badge"><svg class="emblem"><use href="#i-crown"></use></svg></span>
+          <span class="hero-badge-word">CLEVELAND<br><b>CAVALIERS</b></span>
+        </div>
+        <p class="eyebrow">CLEVELAND · KING'S LEDGER</p>
+        <h1 class="home-title">王者总账</h1>
+        <p class="home-en">KING'S LEDGER</p>
+        <p class="home-tagline">把每一道题，打成你的主场。</p>
+        <div class="hero-crest-row" aria-hidden="true">
+          <span class="crest-chip"><svg class="emblem"><use href="#i-cavs"></use></svg><b>CLEVELAND</b></span>
+          <span class="crest-chip"><svg class="emblem"><use href="#i-lj"></use></svg><b>KING JAMES</b></span>
+          <span class="crest-chip"><svg class="emblem"><use href="#i-witness"></use></svg><b>WITNESS</b></span>
+        </div>
+        <div class="home-stats">
+          <div class="home-stat"><span>生涯总分</span><strong><b id="homePoints">0</b><small> 分</small></strong></div>
+          <div class="home-stat"><span>已刷</span><strong><b id="homeDone">0</b><small> / 60</small></strong></div>
+          <div class="home-stat"><span>命中率</span><strong id="homeAcc">—</strong></div>
+          <div class="home-stat"><span>最高连击</span><strong><small>×</small><b id="homeMaxCombo">0</b></strong></div>
+        </div>
+      </div>
+
+      <div class="resume-card" id="resumeCard" hidden>
+        <div class="resume-copy">
+          <p class="eyebrow">比赛中断 · 未打完</p>
+          <strong id="resumeTitle">经典版 · 全部题目</strong>
+          <span id="resumeMeta">已答 0 / 60</span>
+        </div>
+        <div class="resume-actions">
+          <button class="primary-button" id="resumeBtn" type="button">回到场上<svg class="icon"><use href="#i-arrow"></use></svg></button>
+          <button class="link-button" id="newRoundBtn" type="button">重新排一场</button>
+        </div>
+      </div>
+
+      <button class="primary-button hero-start" id="startBtn" type="button">
+        <svg class="icon"><use href="#i-bolt"></use></svg><span>抛镁粉 · 上场</span><svg class="icon"><use href="#i-arrow"></use></svg>
+      </button>
+
+      <div class="menu-grid">
+        <button class="menu-card" id="openWrongBtn" type="button">
+          <svg class="emblem menu-crest" aria-hidden="true"><use href="#i-cavs"></use></svg>
+          <span class="menu-icon wrong"><svg class="icon"><use href="#i-book"></use></svg></span>
+          <span class="menu-text"><strong>录像回放</strong><small id="homeWrongMeta">待复盘 0 · 已复盘 0</small></span>
+          <span class="menu-badge" id="homeWrongBadge" hidden>0</span>
+        </button>
+        <button class="menu-card" id="openFavBtn" type="button">
+          <svg class="emblem menu-crest" aria-hidden="true"><use href="#i-lj"></use></svg>
+          <span class="menu-icon gold"><svg class="icon"><use href="#i-star"></use></svg></span>
+          <span class="menu-text"><strong>高光集锦</strong><small id="homeFavMeta">已收藏 0 题</small></span>
+          <span class="menu-badge gold" id="homeFavBadge" hidden>0</span>
+        </button>
+      </div>
+      <div class="home-oath" aria-hidden="true"><span>STRIVE FOR GREATNESS</span><svg class="emblem"><use href="#i-witness"></use></svg><span>THE LAND · 216</span></div>
+      <p class="home-tip">点上场，LeBron 进场播报先响；进了答题，换成主场进攻音乐。命中是扣篮炸筐，打铁是那声“man~”。右上角喇叭随时全静音。记录只留在你自己的手机上。</p>
+    </section>
+
+    <!-- ============ 赛前布置 ============ -->
+    <section class="view arena-view" id="setupView" hidden aria-label="赛前布置">
+      <svg class="emblem view-crest" aria-hidden="true"><use href="#i-lj"></use></svg>
+      <div class="view-head">
+        <div class="view-head-strip" aria-hidden="true"><svg class="emblem"><use href="#i-cavs"></use></svg><span>CLEVELAND · THE LAND · 216</span><svg class="emblem"><use href="#i-witness"></use></svg></div>
+        <p class="eyebrow">CHECK THE GAME PLAN</p>
+        <h2 class="view-title">赛前布置</h2>
+        <p class="view-desc">选好阵容，划好半场，再把强度定下来。</p>
+      </div>
+
+      <div class="panel">
+        <svg class="emblem panel-crest" aria-hidden="true"><use href="#i-cavs"></use></svg>
+        <div class="panel-head"><span class="step-dot">1</span><h3>选项排位</h3></div>
+        <div class="mode-grid" id="modeGrid" role="group" aria-label="选择版本">
+          <button class="mode-card" type="button" data-mode="classic" aria-pressed="false">
+            <span class="mode-glyph" aria-hidden="true">A<small>B</small><small>C</small><small>D</small></span>
+            <span class="mode-copy"><strong>经典版</strong><span>按原卷题序和选项上场，先把卷面打熟。</span></span>
+            <span class="mode-tick" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+          </button>
+          <button class="mode-card" type="button" data-mode="shuffle" aria-pressed="false">
+            <span class="mode-glyph shuffle" aria-hidden="true">C<small>A</small><small>D</small><small>B</small></span>
+            <span class="mode-copy"><strong>乱序版</strong><span>单选、多选选项每轮重新洗牌；判断题固定「对 / 错」。</span></span>
+            <span class="mode-tick" aria-hidden="true"><svg class="icon"><use href="#i-check"></use></svg></span>
+          </button>
+        </div>
+        <p class="panel-note" id="modeNote"></p>
+      </div>
+
+      <div class="panel">
+        <svg class="emblem panel-crest" aria-hidden="true"><use href="#i-lj"></use></svg>
+        <div class="panel-head"><span class="step-dot">2</span><h3>打哪个半场</h3></div>
+        <div class="scope-grid" id="scopeGrid" role="group" aria-label="选择范围">
+          <button class="scope-chip" type="button" data-scope="all" aria-pressed="false"><span>全部</span><small>60 题</small></button>
+          <button class="scope-chip" type="button" data-scope="single" aria-pressed="false"><span>单选</span><small>20 题</small></button>
+          <button class="scope-chip" type="button" data-scope="multiple" aria-pressed="false"><span>多选</span><small>20 题</small></button>
+          <button class="scope-chip" type="button" data-scope="judge" aria-pressed="false"><span>判断</span><small>20 题</small></button>
+          <button class="scope-chip scope-wide" type="button" data-scope="random" aria-pressed="false"><span>随机抽题</span><small>抽几道 · 题序也打乱</small></button>
+          <button class="scope-chip scope-wide" type="button" data-scope="wrong" aria-pressed="false"><span>录像重练</span><small id="scopeWrongMeta">待复盘 0 题</small></button>
+          <button class="scope-chip scope-wide" type="button" data-scope="favorite" aria-pressed="false"><span>集锦重练</span><small id="scopeFavMeta">已收藏 0 题</small></button>
+        </div>
+        <div class="draw-row" id="drawRow" hidden>
+          <span>随机抽</span>
+          <button class="draw-chip" type="button" data-draw="10" aria-pressed="false">10 题</button>
+          <button class="draw-chip" type="button" data-draw="20" aria-pressed="false">20 题</button>
+          <button class="draw-chip" type="button" data-draw="all" aria-pressed="false">全部 60 题</button>
+        </div>
+        <p class="scope-hint" id="scopeHint"></p>
+      </div>
+
+      <div class="panel intensity-panel">
+        <svg class="emblem panel-crest" aria-hidden="true"><use href="#i-crown"></use></svg>
+        <div class="panel-head"><span class="step-dot">3</span><h3>比赛强度</h3></div>
+        <button class="intensity-toggle" id="shotClockToggle" type="button" aria-pressed="false">
+          <span class="toggle-indicator" aria-hidden="true"></span>
+          <span class="intensity-copy"><strong>24 秒进攻计时</strong><small>每题 24 秒，超时算违例；默认关闭，不想那么紧就别拨开。</small></span>
+        </button>
+      </div>
+
+      <button class="primary-button begin-button" id="beginRoundBtn" type="button"><svg class="emblem btn-emblem" aria-hidden="true"><use href="#i-lj"></use></svg><span>开打</span><svg class="icon"><use href="#i-arrow"></use></svg></button>
+      <p class="center-tip">WITNESS · 中场休息也不丢进度，回来能接着打。</p>
+    </section>
+
+    <!-- ============ 刷题界面 ============ -->
+    <section class="view" id="quizView" hidden aria-label="刷题">
+      <section class="overview" aria-label="本轮记分牌">
+        <svg class="emblem overview-crest" aria-hidden="true"><use href="#i-cavs"></use></svg>
+        <div class="overview-top">
+          <div class="overview-label">
+            <p class="eyebrow" id="roundLabel">全部题目</p>
+            <p class="progress-copy"><strong id="answeredNumber">0</strong><span> / <span id="totalNumber">60</span> 已答</span></p>
+          </div>
+          <div class="score-block">
+            <span>本轮得分</span>
+            <strong id="roundScore">0</strong>
+          </div>
+          <div class="accuracy-block">
+            <span>命中率</span>
+            <strong id="accuracyText">—</strong>
+          </div>
+          <div class="shot-clock" id="shotClock" hidden>
+            <span>进攻时限</span>
+            <strong id="shotClockNum">24</strong>
+          </div>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="答题进度" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0" id="progressTrack">
+          <span id="progressFill"></span>
+        </div>
+        <div class="overview-foot">
+          <span>命中 <b id="correctNumber">0</b></span>
+          <span>打铁 <b id="wrongNumber">0</b></span>
+          <span class="combo-stat" id="comboStat"><span id="comboLabel">连击</span> <b id="comboNumber">0</b></span>
+        </div>
+      </section>
+
+      <main id="mainContent">
+        <section class="question-card" id="questionCard" aria-labelledby="questionStem">
+          <span class="card-jersey" aria-hidden="true">23</span>
+          <svg class="emblem card-crest" aria-hidden="true"><use href="#i-lj"></use></svg>
+          <div class="question-top">
+            <span class="type-pill" id="typePill"><span class="type-dot"></span><span id="typeLabel">单项选择</span></span>
+            <div class="question-tools">
+              <button class="star-button" id="favBtn" type="button" aria-pressed="false" aria-label="收藏本题">
+                <svg class="icon"><use href="#i-star"></use></svg><span id="favLabel">收藏</span>
+              </button>
+              <span class="question-index" id="questionIndex">01<small> / 60</small></span>
+            </div>
+          </div>
+          <h1 class="stem" id="questionStem"></h1>
+          <p class="instruction" id="instruction"></p>
+          <div class="options" id="options" role="group" aria-labelledby="questionStem"></div>
+          <div class="multi-action" id="multiAction" hidden>
+            <p class="multi-hint" id="multiHint">选好所有答案后提交</p>
+            <button class="primary-button submit-button" id="submitBtn" type="button" disabled>提交答案</button>
+          </div>
+          <div class="inline-result" id="inlineResult" hidden>
+            <div class="inline-result-main">
+              <span class="inline-symbol" id="inlineSymbol"></span>
+              <div>
+                <strong id="inlineTitle"></strong>
+                <span id="inlineDetail"></span>
+              </div>
+            </div>
+            <button class="text-button" id="redoInline" type="button">
+              <svg class="icon"><use href="#i-redo"></use></svg>再做一次
+            </button>
+          </div>
+        </section>
+        <div class="egg-bar">
+          <button class="egg-button" id="eggBtn" type="button">我不是彩蛋</button>
+        </div>
+      </main>
+    </section>
+
+    <!-- ============ 录像回放（错题本） ============ -->
+    <section class="view arena-view" id="wrongView" hidden aria-label="录像回放">
+      <svg class="emblem view-crest" aria-hidden="true"><use href="#i-cavs"></use></svg>
+      <div class="view-head">
+        <div class="view-head-strip" aria-hidden="true"><svg class="emblem"><use href="#i-cavs"></use></svg><span>FILM ROOM · LET'S REVIEW</span><svg class="emblem"><use href="#i-lj"></use></svg></div>
+        <p class="eyebrow">FILM ROOM</p>
+        <h2 class="view-title">录像回放</h2>
+        <p class="view-desc">没打进的球自动收进录像室；重练命中变成「已订正」，之后再打铁会重新挂回待订正。</p>
+      </div>
+      <div class="mini-tabs" id="wrongTabs" role="tablist" aria-label="复盘状态">
+        <button type="button" role="tab" data-wtab="active" aria-selected="true">待订正<small id="wrongActiveCount">0</small></button>
+        <button type="button" role="tab" data-wtab="corrected" aria-selected="false">已订正<small id="wrongCorrectedCount">0</small></button>
+      </div>
+      <div class="item-list" id="wrongList"></div>
+      <div class="list-actions" id="wrongActions">
+        <button class="primary-button" id="practiceWrongBtn" type="button"><svg class="icon"><use href="#i-redo"></use></svg><span>重练待订正</span></button>
+        <button class="danger-button" id="clearWrongBtn" type="button">清空录像回放</button>
+      </div>
+    </section>
+
+    <!-- ============ 高光集锦（收藏） ============ -->
+    <section class="view arena-view" id="favView" hidden aria-label="高光集锦">
+      <svg class="emblem view-crest" aria-hidden="true"><use href="#i-lj"></use></svg>
+      <div class="view-head">
+        <div class="view-head-strip" aria-hidden="true"><svg class="emblem"><use href="#i-lj"></use></svg><span>HIGHLIGHTS · KING JAMES</span><svg class="emblem"><use href="#i-witness"></use></svg></div>
+        <p class="eyebrow">HIGHLIGHTS</p>
+        <h2 class="view-title">高光集锦</h2>
+        <p class="view-desc">拿不准的、容易混的，先点颗星收进集锦，回头专门重练。</p>
+      </div>
+      <div class="item-list" id="favList"></div>
+      <div class="list-actions" id="favActions">
+        <button class="primary-button" id="practiceFavBtn" type="button"><svg class="icon"><use href="#i-redo"></use></svg><span>重练收藏</span></button>
+      </div>
+    </section>
+  </div>
+
+  <!-- 底部题目导航 -->
+  <nav class="bottom-nav" id="bottomNav" aria-label="题目导航" hidden>
+    <button class="nav-button nav-prev" id="prevBtn" type="button" aria-label="上一题">
+      <svg class="icon"><use href="#i-left"></use></svg><span>上一题</span>
+    </button>
+    <button class="nav-button nav-sheet" id="openSheetBtn" type="button" aria-label="打开战术板">
+      <svg class="emblem nav-crest" aria-hidden="true"><use href="#i-cavs"></use></svg>
+      <svg class="icon"><use href="#i-grid"></use></svg><span>战术板</span><small id="sheetCount">0/60</small>
+    </button>
+    <button class="nav-button nav-next" id="nextBtn" type="button" aria-label="下一题">
+      <span id="nextLabel">下一题</span><svg class="icon"><use href="#i-right"></use></svg>
+    </button>
+  </nav>
+
+  <!-- 答案反馈 -->
+  <div class="overlay" id="feedbackOverlay" hidden>
+    <section class="sheet feedback-sheet" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+      <div class="sheet-grip" aria-hidden="true"></div>
+      <svg class="emblem sheet-crest" aria-hidden="true"><use href="#i-cavs"></use></svg>
+      <div class="feedback-head">
+        <div class="result-icon" id="feedbackIcon">
+          <svg class="icon"><use href="#i-check"></use></svg>
+        </div>
+        <div class="feedback-copy">
+          <p class="eyebrow" id="feedbackEyebrow">命中 +2</p>
+          <h2 id="feedbackTitle">好球！</h2>
+          <p id="feedbackSubtitle"></p>
+        </div>
+      </div>
+      <div class="answer-panel" id="answerPanel"></div>
+      <div class="note-box" id="feedbackNote" hidden>
+        <span class="note-icon"><svg class="icon"><use href="#i-note"></use></svg></span>
+        <div><strong>场边小注</strong><p id="feedbackNoteText"></p></div>
+      </div>
+      <div class="feedback-actions">
+        <button class="secondary-button" id="redoFromSheet" type="button"><svg class="icon"><use href="#i-redo"></use></svg>再做一次</button>
+        <button class="primary-button" id="continueBtn" type="button"><span id="continueLabel">下一题</span><svg class="icon"><use href="#i-arrow"></use></svg></button>
+      </div>
+    </section>
+  </div>
+
+  <!-- 战术板（答题卡） -->
+  <div class="overlay" id="sheetOverlay" hidden>
+    <section class="sheet palette-sheet" role="dialog" aria-modal="true" aria-labelledby="paletteTitle">
+      <div class="sheet-grip" aria-hidden="true"></div>
+      <svg class="emblem sheet-crest" aria-hidden="true"><use href="#i-lj"></use></svg>
+      <div class="sheet-heading">
+        <div>
+          <p class="eyebrow">TACTICS BOARD</p>
+          <h2 id="paletteTitle">战术板</h2>
+        </div>
+        <button class="round-button" id="closeSheetBtn" type="button" aria-label="关闭战术板">
+          <svg class="icon"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <p class="palette-summary" id="paletteSummary"></p>
+      <div class="palette-scroll">
+        <div class="palette-grid" id="paletteGrid"></div>
+      </div>
+      <div class="palette-legend" aria-label="图例">
+        <span><i class="legend-dot right"></i>命中</span>
+        <span><i class="legend-dot wrong"></i>打铁</span>
+        <span><i class="legend-dot"></i>未答</span>
+        <span><i class="legend-dot current"></i>当前</span>
+      </div>
+      <button class="danger-button" id="resetBtn" type="button"><svg class="icon"><use href="#i-redo"></use></svg>清空本轮，重新开打</button>
+    </section>
+  </div>
+
+  <!-- 赛后数据 -->
+  <div class="overlay overlay-center" id="resultOverlay" hidden>
+    <section class="result-card" id="resultCard" role="dialog" aria-modal="true" aria-labelledby="resultTitle">
+      <button class="round-button result-close" id="resultCloseBtn" type="button" aria-label="关闭成绩">
+        <svg class="icon"><use href="#i-close"></use></svg>
+      </button>
+      <svg class="emblem result-crest result-crest-c" aria-hidden="true"><use href="#i-cavs"></use></svg>
+      <svg class="emblem result-crest result-crest-lj" aria-hidden="true"><use href="#i-lj"></use></svg>
+      <div class="champ-crown" id="champCrown" hidden aria-hidden="true"><svg class="icon"><use href="#i-ring"></use></svg></div>
+      <div class="score-ring" id="scoreRing"><div class="score-ring-inner"><strong id="resultPct">0%</strong><span>命中率</span></div></div>
+      <p class="eyebrow" id="resultEyebrow">FINAL BOX SCORE</p>
+      <h2 id="resultTitle">比赛结束</h2>
+      <div class="result-quip" id="resultQuip"></div>
+      <p class="result-sub" id="resultSub"></p>
+      <div class="result-breakdown" id="resultBreakdown"></div>
+      <div class="champ-banner" aria-hidden="true">CLEVELAND · 2016 · CHAMPIONS</div>
+      <div class="result-actions">
+        <button class="primary-button" id="retryRoundBtn" type="button"><svg class="icon"><use href="#i-redo"></use></svg>再打一场</button>
+        <button class="secondary-button" id="reviewBtn" type="button">回看错题</button>
+      </div>
+      <button class="link-button result-home" id="resultHomeBtn" type="button">回到更衣室</button>
+    </section>
+  </div>
+
+  <!-- 彩蛋 -->
+  <div class="overlay overlay-center" id="eggOverlay" hidden>
+    <div class="easter-wrap">
+      <section class="easter-card" id="easterCard" role="dialog" aria-modal="true" aria-labelledby="eggText">
+        <button class="round-button easter-close" id="eggCloseBtn" type="button" aria-label="关闭">
+          <svg class="icon"><use href="#i-close"></use></svg>
+        </button>
+        <svg class="emblem easter-crest" aria-hidden="true"><use href="#i-crown"></use></svg>
+        <p class="eyebrow" id="eggEyebrow">DO NOT POKE</p>
+        <h2 class="easter-text" id="eggText">真不是彩蛋</h2>
+        <p class="easter-sub" id="eggSub">都说了不是，手别停。</p>
+        <button class="primary-button easter-peck" id="eggPeckBtn" type="button">继续戳</button>
+      </section>
+    </div>
+  </div>
+
+  <!-- 题库说明 -->
+  <div class="overlay overlay-center" id="infoOverlay" hidden>
+    <section class="modal-card info-card" role="dialog" aria-modal="true" aria-labelledby="infoTitle">
+      <button class="round-button modal-close" id="infoCloseBtn" type="button" aria-label="关闭说明">
+        <svg class="icon"><use href="#i-close"></use></svg>
+      </button>
+      <div class="info-crest-row" aria-hidden="true"><svg class="emblem"><use href="#i-cavs"></use></svg><svg class="emblem"><use href="#i-lj"></use></svg><svg class="emblem"><use href="#i-witness"></use></svg></div>
+      <p class="eyebrow">ABOUT THE KING'S LEDGER</p>
+      <h2 id="infoTitle">关于王者总账</h2>
+      <div class="info-copy">
+        <p><b>60 道客观题</b>：单项选择 20 道、多项选择 20 道、判断 20 道，取自财务会计期末复习题，答案与标注版一致。每一轮满分 120 分，答对一题 +2，生涯总分累加记在本机。</p>
+        <p><b>经典版 / 乱序版</b>：经典版按原卷顺序与选项；乱序版只打乱单选、多选的选项，判断题固定「对 / 错」。一轮之内选项顺序不变，新一轮才重新洗牌。</p>
+        <p><b>录像回放 / 高光集锦</b>：答错的题自动进录像回放，重练命中变成「已订正」；点题卡右上角的星，把题收进高光集锦。</p>
+        <p><b>声音</b>：点上场，先放 LeBron 进场播报；进了答题，换成主场进攻音乐。命中是一记扣篮重砸篮筐，打铁是网上玩梗的那声“man~”。右上角喇叭随时全静音，退回首页、结算、离开答题也一律停。两段 BGM 由爸爸提供的素材剪成循环；篮筐与球网声是 SamsterBirdies 的 CC0 录音。</p>
+        <p><b>记录本机保存</b>：进度、总分、错题、收藏都只存在这台手机的浏览器里，不上传、不同步。换手机或清微信缓存会丢。</p>
+      </div>
+      <button class="primary-button info-ok" id="infoOkBtn" type="button">知道了</button>
+    </section>
+  </div>
+
+  <!-- 确认弹窗 -->
+  <div class="overlay overlay-center" id="confirmOverlay" hidden>
+    <section class="modal-card confirm-card" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmText">
+      <div class="confirm-icon"><svg class="icon"><use href="#i-redo"></use></svg></div>
+      <svg class="emblem confirm-crest" aria-hidden="true"><use href="#i-cavs"></use></svg>
+      <h2 id="confirmTitle">直接重开这一场？</h2>
+      <p id="confirmText">这一轮的答题记录会清空。</p>
+      <div class="confirm-actions">
+        <button class="secondary-button" id="confirmCancelBtn" type="button">再等等</button>
+        <button class="primary-button" id="confirmOkBtn" type="button">确定</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="sr-only" id="liveRegion" aria-live="polite"></div>
+
+  <script src="./questions.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

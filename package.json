@@ -1,0 +1,15 @@
+{
+  "name": "kings-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "王者总账 · KING'S LEDGER — 财务会计期末复习刷题 PWA",
+  "scripts": {
+    "serve": "python -m http.server 8000",
+    "test": "node tests/data.cjs && node tests/e2e.cjs",
+    "test:data": "node tests/data.cjs",
+    "test:e2e": "node tests/e2e.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}

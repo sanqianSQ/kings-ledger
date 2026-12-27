@@ -1,0 +1,17 @@
+{
+  "name": "王者总账 · KING'S LEDGER",
+  "short_name": "王者总账",
+  "description": "财务会计期末复习客观题 60 道（单选 20 / 多选 20 / 判断 20）。经典版 / 乱序版、连续得分、录像回放、高光集锦、战术板。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0709",
+  "theme_color": "#12070b",
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
