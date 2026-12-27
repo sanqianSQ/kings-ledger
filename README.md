@@ -13,9 +13,17 @@ cd D:\kings-ledger
 python -m http.server 8000
 ```
 
-浏览器打开 `http://localhost:8000/`。手机用电脑局域网 IP 加 `:8000`。想上 GitHub Pages 或自己的服务器，把整个目录（除去 `node_modules/`、`tests/`、`previews/` 也行）传上去就能跑。
+浏览器打开 `http://localhost:8000/`。手机用电脑局域网 IP 加 `:8000`。在线版见下面「部署」。
 
-> 还没部署、没推送任何仓库。`manifest.webmanifest` 和图标已配好，可以「添加到主屏幕」；没有写 Service Worker，离线断网未做缓存。
+## 部署
+
+- 线上地址：<https://sanqiansq.github.io/kings-ledger/>
+- 仓库：<https://github.com/sanqianSQ/kings-ledger>（公开）
+- 方式：和旧站「税税念」一样，GitHub Pages 从 `main` 分支根目录直接发布（legacy），带 `.nojekyll`；没有绑定自定义域名。
+- 有效期：GitHub Pages 免费版**没有按天/月到期的时间**，只要账号正常、仓库和 Pages 保持开启、仓库保持公开，页面就一直在（改动 push 到 `main` 后自动重新发布）。免费方案限额：站点 ≤ 1 GB、每月约 100 GB 流量、每小时最多 10 次构建；超了可能被限流。
+- 2026-12-28 首次部署后已用无头 Edge 打开线上地址做真实 Audio 冒烟：四支音频实际解码、进场/答题 BGM 实际播放、答对扣篮与压低、反馈浮层上静音（只静音不关反馈）、返回全停，全部通过，无控制台报错、无失败请求。
+
+`manifest.webmanifest` 和图标已配好，可以「添加到主屏幕」；没有写 Service Worker，离线断网未做缓存。
 
 ## 题库
 
